@@ -1,11 +1,11 @@
 {
  "followers": 4,
  "repos": 33,
- "stars": 26,
- "last_push": "2026-12-04T14:38:43Z",
- "commits": 625,
- "contrib_year": 675,
- "contrib_all": 1206,
+ "stars": 27,
+ "last_push": "2026-12-05T12:02:36Z",
+ "commits": 626,
+ "contrib_year": 676,
+ "contrib_all": 1207,
  "days": [
   [
    "2025-11-30",
@@ -1486,6 +1486,10 @@
   [
    "2026-12-04",
    3
+  ],
+  [
+   "2026-12-05",
+   1
   ]
  ],
  "langs_source": "graphql",
@@ -1495,7 +1499,7 @@
    3
   ],
   "Python": [
-   2634270,
+   2637471,
    12
   ],
   "QMake": [
@@ -1550,7 +1554,7 @@
    4,
    "Python",
    "支持OneBot 11协议的QQ平台AI Agent，包含大量工具支持。",
-   "2026-12-02T19:40:24Z"
+   "2026-12-05T12:02:36Z"
   ],
   "ASM-Code": [
    1,
@@ -1637,7 +1641,7 @@
    "2024-12-16T14:16:51Z"
   ],
   "RepArchive": [
-   3,
+   4,
    "Python",
    "Replive 个人资源备份工具：统一 WebUI、资源更新与校验、独立日文本地浏览页面。",
    "2026-12-04T14:38:43Z"
@@ -1782,10 +1786,10 @@
    "branch": "main"
   },
   "Ai_Agent": {
-   "sha": "bf26f32fbb1ea29b322ea00dff77224ecfbdd77a",
-   "at": "2026-12-02T19:38:50Z",
-   "message": "fix(xmonitor): 为多图推文使用等高相册布局",
-   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/bf26f32fbb1ea29b322ea00dff77224ecfbdd77a",
+   "sha": "07b5a58ee7a0d43b3e0a6331ebe433de5546b968",
+   "at": "2026-12-05T11:59:04Z",
+   "message": "fix(music): 免费歌曲卡片使用固定播放地址",
+   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/07b5a58ee7a0d43b3e0a6331ebe433de5546b968",
    "branch": "main"
   },
   "Meru-Track": {
@@ -1838,6 +1842,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 737,
+ "contrib_rolling_year": 738,
  "contribution_year": 2026
 }
