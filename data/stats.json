@@ -2,10 +2,10 @@
  "followers": 4,
  "repos": 33,
  "stars": 27,
- "last_push": "2026-12-05T12:02:36Z",
- "commits": 596,
- "contrib_year": 676,
- "contrib_all": 1207,
+ "last_push": "2026-12-08T10:37:13Z",
+ "commits": 605,
+ "contrib_year": 685,
+ "contrib_all": 1216,
  "days": [
   [
    "2025-12-07",
@@ -1457,11 +1457,11 @@
   ],
   [
    "2026-12-04",
-   3
+   6
   ],
   [
    "2026-12-05",
-   1
+   2
   ],
   [
    "2026-12-06",
@@ -1470,6 +1470,10 @@
   [
    "2026-12-07",
    0
+  ],
+  [
+   "2026-12-08",
+   5
   ]
  ],
  "langs_source": "graphql",
@@ -1479,7 +1483,7 @@
    3
   ],
   "Python": [
-   2637471,
+   2719464,
    12
   ],
   "QMake": [
@@ -1511,15 +1515,15 @@
    2
   ],
   "JavaScript": [
-   276736,
+   302035,
    3
   ],
   "CSS": [
-   67607,
+   69869,
    2
   ],
   "HTML": [
-   30902,
+   32400,
    2
   ],
   "Batchfile": [
@@ -1534,7 +1538,7 @@
    4,
    "Python",
    "支持OneBot 11协议的QQ平台AI Agent，包含大量工具支持。",
-   "2026-12-05T12:02:36Z"
+   "2026-12-07T20:27:21Z"
   ],
   "ASM-Code": [
    1,
@@ -1624,7 +1628,7 @@
    4,
    "Python",
    "Replive 个人资源备份工具：统一 WebUI、资源更新与校验、独立日文本地浏览页面。",
-   "2026-12-04T14:38:43Z"
+   "2026-12-08T10:37:13Z"
   ],
   "shinkansen-follow": [
    0,
@@ -1766,10 +1770,10 @@
    "branch": "main"
   },
   "Ai_Agent": {
-   "sha": "07b5a58ee7a0d43b3e0a6331ebe433de5546b968",
-   "at": "2026-12-05T11:59:04Z",
+   "sha": "4dc7809fefa796717444f9200cb2378ad37e39e4",
+   "at": "2026-12-07T20:27:18Z",
    "message": "fix(music): 免费歌曲卡片使用固定播放地址",
-   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/07b5a58ee7a0d43b3e0a6331ebe433de5546b968",
+   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/4dc7809fefa796717444f9200cb2378ad37e39e4",
    "branch": "main"
   },
   "Meru-Track": {
@@ -1808,10 +1812,10 @@
    "branch": "main"
   },
   "RepArchive": {
-   "sha": "695ddab029a24d4128b1defdc20a74ec8298b9a2",
-   "at": "2026-12-04T14:38:32Z",
-   "message": "Add an appearance switch to the console and stop the generated page f…",
-   "url": "https://github.com/Gu-Haojia/RepArchive/commit/695ddab029a24d4128b1defdc20a74ec8298b9a2",
+   "sha": "126ef5065ac5d4708bfb8096f3960f678eae3585",
+   "at": "2026-12-08T10:37:03Z",
+   "message": "Keep room for photos before they load",
+   "url": "https://github.com/Gu-Haojia/RepArchive/commit/126ef5065ac5d4708bfb8096f3960f678eae3585",
    "branch": "main"
   },
   "shinycolors-profile-template": {
@@ -1822,6 +1826,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 708,
+ "contrib_rolling_year": 717,
  "contribution_year": 2026
 }
