@@ -1,2 +1,2 @@
 <!-- ✦ 本文件由 build.py 生成：配置 config.json / projects.json；python3 build.py 或 --offline --watch ✦ -->
-<p align="center"><img src="assets/shinycolors.svg?v=e736a113c593" width="100%" alt="Lisianthus 的闪耀色彩风格主页 · Lv.36 · 连续贡献 2 天"/></p>
+<p align="center"><img src="assets/shinycolors.svg?v=e872a5af7b11" width="100%" alt="Lisianthus 的闪耀色彩风格主页 · Lv.36 · 连续贡献 1 天"/></p>
