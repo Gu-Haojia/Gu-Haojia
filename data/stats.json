@@ -2,10 +2,10 @@
  "followers": 4,
  "repos": 33,
  "stars": 28,
- "last_push": "2026-12-15T04:08:57Z",
- "commits": 590,
- "contrib_year": 776,
- "contrib_all": 1307,
+ "last_push": "2026-12-17T10:36:32Z",
+ "commits": 593,
+ "contrib_year": 792,
+ "contrib_all": 1323,
  "days": [
   [
    "2025-12-14",
@@ -1478,6 +1478,10 @@
   [
    "2026-12-16",
    0
+  ],
+  [
+   "2026-12-17",
+   16
   ]
  ],
  "langs_source": "graphql",
@@ -1487,7 +1491,7 @@
    3
   ],
   "Python": [
-   2731307,
+   2737301,
    12
   ],
   "QMake": [
@@ -1542,7 +1546,7 @@
    4,
    "Python",
    "支持OneBot 11协议的QQ平台AI Agent，包含大量工具支持。",
-   "2026-12-15T04:08:57Z"
+   "2026-12-17T10:36:32Z"
   ],
   "ASM-Code": [
    1,
@@ -1774,10 +1778,10 @@
    "branch": "main"
   },
   "Ai_Agent": {
-   "sha": "8aca7be51ff03be9003476baf829864d4893186f",
-   "at": "2026-12-15T04:02:46Z",
-   "message": "feat(xmonitor): 共享七天作者缓存并支持手动清空",
-   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/8aca7be51ff03be9003476baf829864d4893186f",
+   "sha": "fdd7c2e9d56ae1db12b50780d1c63dc0923da67f",
+   "at": "2026-12-17T10:35:28Z",
+   "message": "fix(dl): 延长视频上传等待时间并区分发送超时",
+   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/fdd7c2e9d56ae1db12b50780d1c63dc0923da67f",
    "branch": "main"
   },
   "Meru-Track": {
@@ -1830,6 +1834,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 790,
+ "contrib_rolling_year": 806,
  "contribution_year": 2026
 }
