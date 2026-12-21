@@ -2,10 +2,10 @@
  "followers": 4,
  "repos": 33,
  "stars": 27,
- "last_push": "2026-12-17T10:36:32Z",
- "commits": 593,
- "contrib_year": 797,
- "contrib_all": 1328,
+ "last_push": "2026-12-21T12:32:02Z",
+ "commits": 591,
+ "contrib_year": 814,
+ "contrib_all": 1345,
  "days": [
   [
    "2025-12-21",
@@ -1466,6 +1466,10 @@
   [
    "2026-12-20",
    0
+  ],
+  [
+   "2026-12-21",
+   17
   ]
  ],
  "langs_source": "graphql",
@@ -1475,7 +1479,7 @@
    3
   ],
   "Python": [
-   2737301,
+   2738331,
    12
   ],
   "QMake": [
@@ -1530,7 +1534,7 @@
    4,
    "Python",
    "支持OneBot 11协议的QQ平台AI Agent，包含大量工具支持。",
-   "2026-12-17T10:36:32Z"
+   "2026-12-21T12:32:02Z"
   ],
   "ASM-Code": [
    1,
@@ -1762,10 +1766,10 @@
    "branch": "main"
   },
   "Ai_Agent": {
-   "sha": "fdd7c2e9d56ae1db12b50780d1c63dc0923da67f",
-   "at": "2026-12-17T10:35:28Z",
-   "message": "fix(dl): 延长视频上传等待时间并区分发送超时",
-   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/fdd7c2e9d56ae1db12b50780d1c63dc0923da67f",
+   "sha": "183c85fff4aaaf947e4d43c9a5bbc35c98fb5751",
+   "at": "2026-12-21T12:30:43Z",
+   "message": "chore(dl): 升级 yt-dlp 至 2026.12.12",
+   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/183c85fff4aaaf947e4d43c9a5bbc35c98fb5751",
    "branch": "main"
   },
   "Meru-Track": {
@@ -1818,6 +1822,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 811,
+ "contrib_rolling_year": 824,
  "contribution_year": 2026
 }
