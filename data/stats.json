@@ -2,10 +2,10 @@
  "followers": 4,
  "repos": 33,
  "stars": 27,
- "last_push": "2026-12-21T12:32:02Z",
- "commits": 591,
- "contrib_year": 814,
- "contrib_all": 1345,
+ "last_push": "2026-12-26T15:13:23Z",
+ "commits": 592,
+ "contrib_year": 817,
+ "contrib_all": 1348,
  "days": [
   [
    "2025-12-21",
@@ -1486,6 +1486,10 @@
   [
    "2026-12-25",
    0
+  ],
+  [
+   "2026-12-26",
+   1
   ]
  ],
  "langs_source": "graphql",
@@ -1495,7 +1499,7 @@
    3
   ],
   "Python": [
-   2738331,
+   2738332,
    12
   ],
   "QMake": [
@@ -1550,7 +1554,7 @@
    4,
    "Python",
    "支持OneBot 11协议的QQ平台AI Agent，包含大量工具支持。",
-   "2026-12-21T12:32:02Z"
+   "2026-12-26T14:17:39Z"
   ],
   "ASM-Code": [
    1,
@@ -1646,7 +1650,7 @@
    0,
    "JavaScript",
    "新干线随行：沿保存的日本铁路曲线推算列车位置，一键同步网页 Geolocation 的 Tampermonkey 脚本。",
-   "2026-12-10T07:06:09Z"
+   "2026-12-26T15:13:23Z"
   ],
   "shinycolors-profile-template": [
    0,
@@ -1782,10 +1786,10 @@
    "branch": "main"
   },
   "Ai_Agent": {
-   "sha": "183c85fff4aaaf947e4d43c9a5bbc35c98fb5751",
-   "at": "2026-12-21T12:30:43Z",
-   "message": "chore(dl): 升级 yt-dlp 至 2026.12.12",
-   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/183c85fff4aaaf947e4d43c9a5bbc35c98fb5751",
+   "sha": "134797e31eb564b8282205c92c611cc054ef3c2d",
+   "at": "2026-12-26T14:17:12Z",
+   "message": "fix(xmonitor): 将推文发送超时延长至 150 秒",
+   "url": "https://github.com/Gu-Haojia/Ai_Agent/commit/134797e31eb564b8282205c92c611cc054ef3c2d",
    "branch": "main"
   },
   "Meru-Track": {
@@ -1810,10 +1814,10 @@
    "branch": "main"
   },
   "shinkansen-follow": {
-   "sha": "f5010988c22b4fd6cc4f6918e424ee1734cd89ed",
-   "at": "2026-09-05T06:55:04Z",
-   "message": "fix: fit panel to the visible viewport and start collapsed",
-   "url": "https://github.com/Gu-Haojia/shinkansen-follow/commit/f5010988c22b4fd6cc4f6918e424ee1734cd89ed",
+   "sha": "009d8d262d93bade74ad668c7714c78282c1737b",
+   "at": "2026-12-26T15:13:21Z",
+   "message": "docs: point install links at v0.7.0",
+   "url": "https://github.com/Gu-Haojia/shinkansen-follow/commit/009d8d262d93bade74ad668c7714c78282c1737b",
    "branch": "main"
   },
   "buo-dojo": {
@@ -1838,6 +1842,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 824,
+ "contrib_rolling_year": 825,
  "contribution_year": 2026
 }
