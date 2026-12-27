@@ -2,39 +2,11 @@
  "followers": 4,
  "repos": 33,
  "stars": 27,
- "last_push": "2026-12-26T15:13:23Z",
- "commits": 592,
- "contrib_year": 817,
- "contrib_all": 1348,
+ "last_push": "2026-12-27T08:13:47Z",
+ "commits": 596,
+ "contrib_year": 819,
+ "contrib_all": 1350,
  "days": [
-  [
-   "2025-12-21",
-   0
-  ],
-  [
-   "2025-12-22",
-   0
-  ],
-  [
-   "2025-12-23",
-   1
-  ],
-  [
-   "2025-12-24",
-   2
-  ],
-  [
-   "2025-12-25",
-   0
-  ],
-  [
-   "2025-12-26",
-   0
-  ],
-  [
-   "2025-12-27",
-   1
-  ],
   [
    "2025-12-28",
    0
@@ -1490,6 +1462,10 @@
   [
    "2026-12-26",
    1
+  ],
+  [
+   "2026-12-27",
+   4
   ]
  ],
  "langs_source": "graphql",
@@ -1531,7 +1507,7 @@
    2
   ],
   "JavaScript": [
-   302035,
+   363472,
    3
   ],
   "CSS": [
@@ -1650,7 +1626,7 @@
    0,
    "JavaScript",
    "新干线随行：沿保存的日本铁路曲线推算列车位置，一键同步网页 Geolocation 的 Tampermonkey 脚本。",
-   "2026-12-26T15:13:23Z"
+   "2026-12-27T08:13:47Z"
   ],
   "shinycolors-profile-template": [
    0,
@@ -1814,10 +1790,10 @@
    "branch": "main"
   },
   "shinkansen-follow": {
-   "sha": "009d8d262d93bade74ad668c7714c78282c1737b",
-   "at": "2026-12-26T15:13:21Z",
-   "message": "docs: point install links at v0.7.0",
-   "url": "https://github.com/Gu-Haojia/shinkansen-follow/commit/009d8d262d93bade74ad668c7714c78282c1737b",
+   "sha": "172540af4a1f26a73ee0465220edeef5edd837dc",
+   "at": "2026-12-27T08:13:45Z",
+   "message": "feat: realistic first fix and native interface shape (v0.7.2)",
+   "url": "https://github.com/Gu-Haojia/shinkansen-follow/commit/172540af4a1f26a73ee0465220edeef5edd837dc",
    "branch": "main"
   },
   "buo-dojo": {
@@ -1842,6 +1818,6 @@
    "branch": "main"
   }
  },
- "contrib_rolling_year": 825,
+ "contrib_rolling_year": 829,
  "contribution_year": 2026
 }
